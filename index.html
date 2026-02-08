@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canberra Tutoring - Maths Tutoring That Builds Confidence</title>
+  <meta name="description" content="Patient, qualified maths tutoring in Canberra. We help your child understand — not just memorise — so they actually enjoy learning.">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-container">
+      <a href="#" class="logo">Canberra Tutoring</a>
+      
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#what-you-get">What You Get</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact" class="btn btn-primary">Book Free Assessment</a>
+      </nav>
+      
+      <!-- Mobile Toggle -->
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <svg class="icon-close hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    
+    <!-- Mobile Nav -->
+    <div class="mobile-nav hidden" id="mobileNav">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#what-you-get">What You Get</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact" class="btn btn-primary">Book Free Assessment</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: url('images/hero-bg.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="hero-container">
+        <div class="hero-card">
+          <h1>End Homework Stress. <span class="text-primary">Build Maths Confidence.</span></h1>
+          <p>Patient, qualified maths tutoring in Canberra. We help your child understand — not just memorise — so they actually enjoy learning.</p>
+          <a href="#contact" class="btn btn-primary btn-lg">Book Free Assessment</a>
+          <div class="badges">
+            <span class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              Trusted locally
+            </span>
+            <span class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              Qualified tutors
+            </span>
+            <span class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              Proven results
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Card -->
+    <section class="pricing">
+      <div class="pricing-container">
+        <div class="pricing-card">
+          <span class="pricing-badge">Most Popular Package</span>
+          <h2>11 Lessons</h2>
+          <p class="price">$55 <span>per lesson</span></p>
+          <div class="pricing-features">
+            <div class="feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              <span>Personalised lesson plans tailored to your child</span>
+            </div>
+            <div class="feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              <span>Weekly progress updates sent to parents</span>
+            </div>
+            <div class="feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              <span>Flexible rescheduling — life happens!</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary btn-lg btn-full">Book Free Assessment</a>
+          <p class="pricing-note">No obligation • Takes 15 minutes</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+      <div class="section-container">
+        <h2>How We Remove the Struggle</h2>
+        <p class="section-subtitle">Three simple steps to get your child back on track with maths.</p>
+        <div class="steps-grid">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Free Assessment</h3>
+            <p>We meet your child (online or in-person) to understand their current level, learning style, and where they need help.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>Personal Learning Plan</h3>
+            <p>We create a tailored plan that targets gaps, builds on strengths, and aligns with the school curriculum.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>Weekly Tutoring + Updates</h3>
+            <p>Your child gets consistent, patient 1-on-1 sessions. You get clear weekly updates on their progress.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="what-you-get" class="features">
+      <div class="section-container">
+        <h2>What You Get</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path>
+            </svg>
+            <h3>Individual Learning Plan</h3>
+            <p>Every student gets a plan built around their unique needs, strengths, and school curriculum.</p>
+          </div>
+          <div class="feature-card">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"></path>
+            </svg>
+            <h3>Patient, Qualified Tutors</h3>
+            <p>Our tutors are experienced, background-checked, and trained to make maths feel approachable.</p>
+          </div>
+          <div class="feature-card">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"></path>
+            </svg>
+            <h3>Clear Weekly Feedback</h3>
+            <p>After every session, parents receive a summary of what was covered and how their child progressed.</p>
+          </div>
+          <div class="feature-card">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <h3>Flexible Scheduling</h3>
+            <p>Book sessions that work for your family. Need to reschedule? No stress — we make it easy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+      <div class="section-container">
+        <h2>What Parents Say</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="quote">"My daughter used to cry over homework. After just 6 weeks of tutoring, she's actually asking to do extra maths practice. I can't believe the change."</p>
+            <p class="author">Sarah M.</p>
+            <p class="role">Parent of Year 5 student</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="quote">"The weekly updates are a game-changer. I always know exactly what my son is working on and where he's improving. It's worth every cent."</p>
+            <p class="author">James T.</p>
+            <p class="role">Parent of Year 8 student</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="quote">"Patient, kind, and actually makes maths fun. Our tutor understood exactly where my child was struggling and built her confidence from there."</p>
+            <p class="author">Linda K.</p>
+            <p class="role">Parent of Year 3 student</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner" style="background-image: url('images/cta-bg.jpg');">
+      <div class="cta-overlay"></div>
+      <div class="cta-container">
+        <h2>Give Your Child Confidence in Maths</h2>
+        <a href="#contact" class="btn btn-primary btn-lg">Book Free Assessment</a>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact">
+      <div class="contact-container">
+        <h2>Book Your Free Assessment</h2>
+        <p class="section-subtitle">Fill in the form below and we'll get back to you within 24 hours.</p>
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required maxlength="100">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required maxlength="255">
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="04XX XXX XXX" required maxlength="20">
+          </div>
+          <div class="form-group">
+            <label for="year">Child's Year Level</label>
+            <select id="year" name="year" required>
+              <option value="">Select year level</option>
+              <option value="year-1">Year 1</option>
+              <option value="year-2">Year 2</option>
+              <option value="year-3">Year 3</option>
+              <option value="year-4">Year 4</option>
+              <option value="year-5">Year 5</option>
+              <option value="year-6">Year 6</option>
+              <option value="year-7">Year 7</option>
+              <option value="year-8">Year 8</option>
+              <option value="year-9">Year 9</option>
+              <option value="year-10">Year 10</option>
+              <option value="year-11">Year 11</option>
+              <option value="year-12">Year 12</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Additional Message</label>
+            <textarea id="message" name="message" placeholder="Tell us a bit about what your child needs help with..." maxlength="1000"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Book Free Assessment</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Canberra Tutoring</h3>
+          <p>Patient, qualified maths tutoring that builds real confidence.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#what-you-get">What You Get</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <ul>
+            <li>hello@canberratutoring.com.au</li>
+            <li>Canberra, ACT, Australia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Canberra Tutoring. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden">
+    <div class="toast-content">
+      <h4>Assessment Booked!</h4>
+      <p>We'll be in touch within 24 hours to confirm your free assessment.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
